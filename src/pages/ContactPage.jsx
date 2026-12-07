@@ -46,7 +46,7 @@ export default function ContactPage() {
             </article>
             <article className="contact-card reveal reveal-zoom">
               <div className="contact-icon"><MailIcon /></div>
-              <h2>Email Support</h2>
+              <h2>Mail us</h2>
               <p>
                 <a href="mailto:Maps.Instruments@gmail.com">Maps.Instruments@gmail.com</a>
                 <br />

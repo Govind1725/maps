@@ -61,8 +61,8 @@ export default function HomePage() {
           </SectionHeading>
           <img
             className="why-image reveal reveal-right"
-            src={asset("home/why-partner.jpg")}
-            alt="Calibration equipment"
+            src={asset("home/high-tech-industrial-measurement-services.png")}
+            alt="High-tech industrial measurement services"
             width="800"
             height="640"
             loading="lazy"

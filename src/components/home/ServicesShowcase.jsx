@@ -1,23 +1,24 @@
 import { Link } from "react-router-dom";
+import { asset } from "../../data/assets";
 import { serviceDetails } from "../../data/serviceDetails";
 import { rentalServices } from "../../data/siteData";
 import Glyph from "../common/Glyph";
 import SectionHeading from "../common/SectionHeading";
 
-const serviceIcons = {
-  ecl: "zap",
-  thcl: "target",
-  pcl: "layers",
-  dcl: "cpu",
-  fcl: "layers",
-  mcl: "award",
-  tocl: "cpu",
-  vcl: "cloud",
-  afvcl: "zap",
-  aslcl: "layers",
-  fmc: "cloud",
-  olcl: "sparkles",
-  ccl: "shield",
+const serviceImages = {
+  ecl: "pages/calibration-devices.jpg",
+  thcl: "pages/techno-lab.jpg",
+  pcl: "pages/lab-wide.webp",
+  dcl: "home/calibration-banner.png",
+  fcl: "home/why-partner.jpg",
+  mcl: "home/about-1.jpg",
+  tocl: "home/about-2.jpg",
+  vcl: "home/hero-1.jpg",
+  afvcl: "home/hero-2.jpg",
+  aslcl: "home/hero-3.jpg",
+  fmc: "pages/calibration-devices.jpg",
+  olcl: "pages/techno-lab.jpg",
+  ccl: "pages/lab-wide.webp",
 };
 
 function instrumentCount(service) {
@@ -45,10 +46,14 @@ export default function ServicesShowcase() {
         <div className="offer-grid reveal">
           {serviceDetails.map((service, index) => (
             <Link className="offer-card" to={`/services#${service.id}`} key={service.id}>
-              <div className="offer-card-top">
-                <span className="offer-icon">
-                  <Glyph name={serviceIcons[service.id] || "shield"} />
-                </span>
+              <div className="offer-media">
+                <img
+                  className="offer-media-image"
+                  src={asset(serviceImages[service.id] || "pages/calibration-devices.jpg")}
+                  alt={service.name}
+                  loading="lazy"
+                  decoding="async"
+                />
                 <span className="offer-index">{String(index + 1).padStart(2, "0")}</span>
               </div>
               <h3>{service.name}</h3>

@@ -112,6 +112,8 @@ export const serviceDetails = [
             "Oven – Multipoint",
             "Refrigerator – Multipoint",
             "Furnaces – Multipoint",
+            "Melting point apparatus",
+            "Hot Plate Calibration",
           ],
           [
             "Incubators",
@@ -119,8 +121,6 @@ export const serviceDetails = [
             "Deep Freezers – Multipoint",
             "Humidity Chambers – Multipoint",
             "Walking Chamber Calibration",
-            "Melting point apparatus",
-            "Hot Plate Calibration",
             "SPRT, PRT Calibration",
             "Precision RTD",
             "Digital reference thermometer",

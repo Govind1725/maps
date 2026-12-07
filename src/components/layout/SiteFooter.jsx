@@ -34,7 +34,7 @@ export default function SiteFooter() {
         <div className="container footer-main">
           <div className="footer-brand">
             <Link to="/">
-              <img className="footer-logo" src={asset("brand/logo-white.svg")} alt="MAPS" width="1000" height="480" />
+              <img className="footer-logo" src={asset("brand/maps-logo.png")} alt="MAPS" width="1125" height="337" />
             </Link>
             <p>
               Your trusted partner for precision calibration and instrument repair.
@@ -78,14 +78,14 @@ export default function SiteFooter() {
                   Kanchipuram - 601301
                 </span>
               </span>
-              <a className="footer-contact-item" href="mailto:Maps.Instruments@gmail.com">
+              <span className="footer-contact-item">
                 <MailIcon className="footer-contact-icon" />
-                <span>Maps.Instruments@gmail.com</span>
-              </a>
-              <a className="footer-contact-item" href="mailto:info.mapsinstruments@gmail.com">
-                <MailIcon className="footer-contact-icon" />
-                <span>info.mapsinstruments@gmail.com</span>
-              </a>
+                <span>
+                  <a href="mailto:Maps.Instruments@gmail.com">Maps.Instruments@gmail.com</a>
+                  <br />
+                  <a href="mailto:info.mapsinstruments@gmail.com">info.mapsinstruments@gmail.com</a>
+                </span>
+              </span>
               <a className="footer-contact-item" href="tel:+919585671997">
                 <PhoneIcon className="footer-contact-icon" />
                 <span>+91 9585671997</span>

@@ -463,13 +463,25 @@ a {
   min-height: calc(100svh - var(--header-height));
   padding: 60px 0 100px;
   overflow: hidden;
-  background-color: #ffffff;
-  background-image:
-    linear-gradient(rgba(15, 23, 42, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(15, 23, 42, 0.07) 1px, transparent 1px);
-  background-repeat: repeat;
-  background-position: center;
-  background-size: 48px 48px;
+  background-color: #0f172a;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.2) 45%, rgba(15, 23, 42, 0.2) 100%),
+    radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.06), rgba(15, 23, 42, 0.12) 70%);
 }
 
 .hero-track {
@@ -836,17 +848,20 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 460px;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #fff;
 }
 
 .about-image-main {
   display: block;
-  width: 92%;
-  aspect-ratio: 1 / 1;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
   border-radius: 30px;
   background: #fff;
-  box-shadow: var(--shadow-lg);
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
 
 .about-image-secondary {
@@ -1013,33 +1028,44 @@ a {
   opacity: 1;
 }
 
-.offer-card-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
+.offer-media {
+  position: relative;
+  width: 100%;
+  height: 180px;
   margin-bottom: 18px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface-2);
 }
 
-.offer-icon {
-  display: grid;
-  width: 48px;
-  height: 48px;
-  place-items: center;
-  border-radius: 14px;
-  background: linear-gradient(135deg, var(--primary-soft), #e0f2fe);
-  color: var(--primary);
+.offer-media-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease);
 }
 
-.offer-icon svg {
-  width: 23px;
-  height: 23px;
+.offer-card:hover .offer-media-image {
+  transform: scale(1.04);
 }
 
 .offer-index {
-  color: var(--line-dark);
-  font-size: 0.78rem;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--primary);
+  font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.08em;
+  box-shadow: var(--shadow-sm);
 }
 
 .offer-card h3 {
@@ -1970,9 +1996,9 @@ a {
 
 .why-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
-  gap: 70px;
+  gap: 60px;
 }
 
 .why-copy {
@@ -2003,6 +2029,8 @@ a {
 
 .why-image {
   width: 100%;
+  min-height: 420px;
+  object-fit: cover;
   border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 28px;
   box-shadow: 0 36px 80px -36px rgba(0, 0, 0, 0.9);
@@ -2519,6 +2547,12 @@ a {
   overflow-wrap: anywhere;
 }
 
+.home-contact-card strong a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
 /* ============================================================
    Clients + marquee (kept for /clients)
    ============================================================ */
@@ -2829,6 +2863,12 @@ a {
   color: var(--slate);
   font-size: 0.88rem;
   overflow-wrap: anywhere;
+  font-weight: 400;
+}
+
+.contact-card p a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .contact-form-wrap {
@@ -3007,8 +3047,14 @@ a {
 }
 
 .footer-logo {
+  display: block;
   width: 168px;
+  height: auto;
   margin-bottom: 20px;
+  object-fit: contain;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
 }
 
 .footer-brand p {
@@ -3071,7 +3117,13 @@ a {
   line-height: 1.6;
 }
 
-.footer-contact-item:hover {
+.footer-contact-item a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.footer-contact-item a:hover {
   color: #67e8f9;
 }
 
@@ -3092,17 +3144,17 @@ a {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  padding: 22px 0;
-  color: #64748b;
+  padding: 12px 0;
+  color: #fff;
   font-size: 0.78rem;
 }
 
 .footer-legal a {
-  color: #94a3b8;
+  color: #fff;
 }
 
 .footer-legal a:hover {
-  color: #67e8f9;
+  color: #e2e8f0;
 }
 
 .whatsapp {
@@ -3250,7 +3302,7 @@ a {
   }
 
   .about-visuals {
-    min-height: 460px;
+    min-height: auto;
   }
 
   .expertise-left,
@@ -3491,7 +3543,7 @@ a {
   }
 
   .about-visuals {
-    min-height: 360px;
+    min-height: auto;
   }
 
   .about-image-secondary {
@@ -3620,7 +3672,7 @@ a {
   }
 
   .about-visuals {
-    min-height: 320px;
+    min-height: auto;
   }
 
   .about-image-secondary {
@@ -3890,7 +3942,7 @@ img, video, svg {
   }
 
   .about-visuals {
-    min-height: 320px;
+    min-height: auto;
   }
 
   /* Accreditation */
@@ -4218,7 +4270,7 @@ img, video, svg {
   }
 
   .about-visuals {
-    min-height: 300px;
+    min-height: auto;
   }
 
   /* Footer */

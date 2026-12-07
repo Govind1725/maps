@@ -3,14 +3,15 @@ import { Link } from "react-router-dom";
 import { asset } from "../../data/assets";
 import { ArrowIcon } from "../common/Icons";
 
-const slides = ["home/hero-1.jpg", "home/hero-2.jpg", "home/hero-3.jpg"];
+
 
 const staggerStep = 0.022;
 
 const rotatingPhrases = [
   "17025 Accredited Calibration",
   "Instrument Repair and Service",
-  "Industrial Measurement and Calibration Service",
+  "Measurement and Calibration Service",
+  "Consulting and Training Service",
   "Traceable Compliance to NIST & BIPM",
   "Instrument Rental and Supply",
 ];
@@ -67,26 +68,18 @@ function Typewriter() {
 }
 
 export default function HeroCarousel() {
-  const [active, setActive] = useState(0);
-
   const lineOne = "ISO/IEC 17025:2017";
   const lineTwo = "For Accredited Laboratory";
   const lineTwoDelay = lineOne.length * staggerStep + 0.14;
 
   return (
     <section className="accreditation-hero" aria-label="Accreditation highlights">
-      <div className="hero-track" style={{ transform: `translate3d(-${active * 100}%, 0, 0)` }}>
-        {slides.map((slide) => (
-          <div
-            className="hero-slide"
-            style={{ backgroundImage: `url('${asset(slide)}')` }}
-            aria-hidden="true"
-            key={slide}
-          />
-        ))}
-      </div>
+      <video className="hero-video" autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
+        <source src="/videos/mapshero.webm" type="video/webm" />
+      </video>
+      <div className="hero-video-overlay" aria-hidden="true" />
       <div className="hero-overlay">
-        <div className="hero-content" key={active}>
+        <div className="hero-content">
           <span className="hero-badge"><i /> ISO/IEC 17025:2017 Accredited Laboratory</span>
           <h2 className="hero-slide-title">
             <StaggerText text={lineOne} />
@@ -106,18 +99,6 @@ export default function HeroCarousel() {
           <Link className="button hero-btn hero-btn--ghost" to="/contact">
             Get a Quote
           </Link>
-        </div>
-        <div className="hero-dots" role="group" aria-label="Slide navigation">
-          {slides.map((slide, index) => (
-            <button
-              className={`hero-dot${index === active ? " is-active" : ""}`}
-              type="button"
-              aria-label={`Go to slide ${index + 1}`}
-              aria-current={index === active}
-              onClick={() => setActive(index)}
-              key={slide}
-            />
-          ))}
         </div>
       </div>
       <div className="hero-scroll" aria-hidden="true">

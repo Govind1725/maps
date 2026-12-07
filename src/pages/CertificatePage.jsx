@@ -4,6 +4,12 @@ import ProcurementSection from "../components/home/ProcurementSection";
 import CertificateVerificationSection from "../components/additions/CertificateVerificationSection";
 import CtaBand from "../components/home/CtaBand";
 
+const accreditationItems = [
+  { title: "Certificate of Accreditation", note: "Will be updated shortly" },
+  { title: "SAAC Accreditation", note: "Will be updated shortly" },
+  { title: "NABL Accreditation", note: "Will be updated shortly" }
+];
+
 export default function CertificatePage() {
   return (
     <>
@@ -17,12 +23,14 @@ export default function CertificatePage() {
             highlight="Certifications"
           />
           <div className="certificates-grid">
-            <div className="certificate-card reveal">
-              <div className="certificate-status">
-                <h3>Certification documents</h3>
-                <p>Will be updated shortly</p>
+            {accreditationItems.map((item) => (
+              <div className="certificate-card reveal" key={item.title}>
+                <div className="certificate-status">
+                  <h3>{item.title}</h3>
+                  <p>{item.note}</p>
+                </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

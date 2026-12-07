@@ -156,8 +156,6 @@ export const labData = [
           "SPRT / PRT Calibration",
           "Precision RTD",
           "Digital Reference Thermometer",
-          "Melting Point Apparatus",
-          "Hot Plate Calibration",
         ],
       },
       {
@@ -175,6 +173,8 @@ export const labData = [
           "Refrigerator – Multipoint",
           "Furnaces – Multipoint",
           "Auto Claves",
+          "Melting Point Apparatus",
+          "Hot Plate Calibration",
         ],
       },
     ],

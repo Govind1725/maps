@@ -242,20 +242,17 @@ export default function CoreServiceDetail({ service }) {
                   <strong>+91 9585671997</strong>
                 </span>
               </a>
-              <a className="svc-enquiry-contact" href="mailto:Maps.Instruments@gmail.com">
+              <div className="svc-enquiry-contact">
                 <span className="svc-enquiry-icon"><MailIcon /></span>
                 <span>
-                  <small>Email us</small>
-                  <strong>Maps.Instruments@gmail.com</strong>
+                  <small>Mail us</small>
+                  <strong>
+                    <a href="mailto:Maps.Instruments@gmail.com">Maps.Instruments@gmail.com</a>
+                    <br />
+                    <a href="mailto:info.mapsinstruments@gmail.com">info.mapsinstruments@gmail.com</a>
+                  </strong>
                 </span>
-              </a>
-              <a className="svc-enquiry-contact" href="mailto:info.mapsinstruments@gmail.com">
-                <span className="svc-enquiry-icon"><MailIcon /></span>
-                <span>
-                  <small>Email us</small>
-                  <strong>info.mapsinstruments@gmail.com</strong>
-                </span>
-              </a>
+              </div>
               <div className="svc-enquiry-contact">
                 <span className="svc-enquiry-icon"><PinIcon /></span>
                 <span>

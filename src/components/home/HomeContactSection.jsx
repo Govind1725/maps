@@ -31,20 +31,17 @@ export default function HomeContactSection() {
               <strong>+91 9585671997</strong>
             </span>
           </a>
-          <a className="home-contact-card" href="mailto:Maps.Instruments@gmail.com">
+          <div className="home-contact-card">
             <span className="home-contact-icon"><MailIcon /></span>
             <span>
-              <small>Email us</small>
-              <strong>Maps.Instruments@gmail.com</strong>
+              <small>Mail us</small>
+              <strong>
+                <a href="mailto:Maps.Instruments@gmail.com">Maps.Instruments@gmail.com</a>
+                <br />
+                <a href="mailto:info.mapsinstruments@gmail.com">info.mapsinstruments@gmail.com</a>
+              </strong>
             </span>
-          </a>
-          <a className="home-contact-card" href="mailto:info.mapsinstruments@gmail.com">
-            <span className="home-contact-icon"><MailIcon /></span>
-            <span>
-              <small>Email us</small>
-              <strong>info.mapsinstruments@gmail.com</strong>
-            </span>
-          </a>
+          </div>
           <div className="home-contact-card">
             <span className="home-contact-icon"><PinIcon /></span>
             <span>
