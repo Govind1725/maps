@@ -71,7 +71,7 @@ export default function SiteFooter() {
               <span className="footer-contact-item">
                 <PinIcon className="footer-contact-icon" />
                 <span>
-                  2/944, Gandhinagar, Thenathopu Street,
+                  2/350A, Gandhi Nagar, Pillayar Kovil Street,
                   <br />
                   108, Manimangalam Village, Padappai,
                   <br />

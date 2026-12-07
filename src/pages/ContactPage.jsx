@@ -37,7 +37,7 @@ export default function ContactPage() {
               <div className="contact-icon"><PinIcon /></div>
               <h2>Head Office</h2>
               <p>
-                2/944, Gandhinagar, Thenathopu Street,
+                2/350A, Gandhi Nagar, Pillayar Kovil Street,
                 <br />
                 108, Manimangalam Village, Padappai,
                 <br />

@@ -4,6 +4,7 @@ import { asset } from "../../data/assets";
 import { useBodyLock } from "../../hooks/useBodyLock";
 import { ChevronIcon } from "../common/Icons";
 import ThemeToggle from "../common/ThemeToggle";
+import LanguageSwitcher from "../common/LanguageSwitcher";
 
 const isPortfolioPath = (pathname) => pathname.startsWith("/portfolio");
 
@@ -102,6 +103,9 @@ export default function SiteHeader() {
                 </li>
                 <li className="nav-item">
                   <Link className={`nav-link${isActive("/contact") ? " is-active" : ""}`} to="/contact">Contact</Link>
+                </li>
+                <li className="nav-item nav-item-lang">
+                  <LanguageSwitcher />
                 </li>
               </ul>
             </nav>

@@ -1390,6 +1390,119 @@ a.svc-enquiry-contact:hover {
   }
 }
 
+/* Language switcher in header */
+.lang-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 10px;
+  padding: 0 10px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+
+.nav-item-lang {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item-lang .lang-switcher {
+  margin-right: 0;
+}
+
+.lang-switcher:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.lang-switcher-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.lang-switcher-icon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  padding-right: 14px;
+  cursor: pointer;
+  min-width: 74px;
+}
+
+.lang-select:focus {
+  outline: none;
+}
+
+.lang-switcher:focus-within {
+  outline: 3px solid rgba(96, 165, 250, 0.28);
+  outline-offset: 2px;
+}
+
+.lang-switcher::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-right: 1.8px solid currentColor;
+  border-bottom: 1.8px solid currentColor;
+  transform: translateY(-65%) rotate(45deg);
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .lang-switcher {
+    margin-right: 8px;
+    padding: 0 8px;
+  }
+  .lang-select {
+    min-width: 62px;
+    font-size: 0.74rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav-item-lang {
+    padding: 10px 14px;
+  }
+
+  .nav-item-lang .lang-switcher {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-item-lang .lang-select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .lang-select {
+    width: 72px;
+    min-width: 0;
+  }
+}
+
 /* Sticky call button above the WhatsApp icon */
 .sticky-dial {
   position: fixed;
