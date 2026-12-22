@@ -2229,7 +2229,7 @@ body.nav-open .menu-toggle span::after {
   color: var(--blue);
 }
 
-/* Clients + portfolio */
+/* Clients */
 .clients-gallery {
   padding: 72px 0 88px;
   background: var(--white);
@@ -2237,31 +2237,6 @@ body.nav-open .menu-toggle span::after {
 
 .clients-gallery .clients-marquee {
   margin-bottom: 20px;
-}
-
-.portfolio-gallery {
-  padding: 72px 0 96px;
-  background: var(--ivory);
-}
-
-.portfolio-item {
-  display: block;
-  width: 100%;
-  padding: 0;
-  overflow: hidden;
-  background: none;
-  border: 0;
-  border-radius: var(--radius);
-}
-
-.portfolio-item img {
-  width: 100%;
-  border-radius: var(--radius);
-  transition: transform 0.5s var(--ease);
-}
-
-.portfolio-item:hover img {
-  transform: scale(1.03);
 }
 
 .lightbox {

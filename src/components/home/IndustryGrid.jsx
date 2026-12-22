@@ -28,37 +28,37 @@ const industries = [
   {
     id: "pharma-healthcare",
     title: "Pharma & Healthcare",
-    image: "reference/industries/healthcare.png",
+    image: "industries/pharma-healthcare.jpg",
   },
   {
     id: "automotive",
     title: "Automotive",
-    image: "industries/automobile.png",
+    image: "industries/automotive.jpg",
   },
   {
     id: "manufacturing",
     title: "Manufacturing",
-    image: "industries/manufacturing.png",
+    image: "industries/manufacturing-new.jpg",
   },
   {
     id: "food-processing",
     title: "Food Processing",
-    image: "reference/industries/hospitality.png",
+    image: "industries/food-processing.jpg",
   },
   {
     id: "electrical-electronics",
     title: "Electrical & Electronics",
-    image: "reference/industries/corporate_it.png",
+    image: "industries/electrical-electronics.png",
   },
   {
     id: "government-psus",
     title: "Government & PSUs",
-    image: "reference/industries/banking_finance.png",
+    image: "industries/government-psus.jpg",
   },
   {
     id: "research-labs",
     title: "Research & Testing Labs",
-    image: "labs/vcl.png",
+    image: "industries/research-testing-labs.jpg",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function IndustryGrid() {
               <h2 className="ind-title">Industries We Serve</h2>
             </div>
             <Link to="/services" className="ind-top-cta">
-              <span>Explore Our Industries</span>
+              <span>Explore Our Services</span>
               <ArrowRightIcon className="ind-cta-arrow" />
             </Link>
           </div>

@@ -1,4 +1,4 @@
-export const routeMeta = {
+﻿export const routeMeta = {
   home: {
     path: "/",
     page: "home",
@@ -9,105 +9,98 @@ export const routeMeta = {
   about: {
     path: "/about",
     page: "about",
-    title: "About – MAPS",
+    title: "About â€“ MAPS",
     label: "About",
     description: "Learn about MAPS, our vision, mission, core values, and commitment to accurate calibration services."
   },
   clients: {
     path: "/clients",
     page: "clients",
-    title: "Our Clients – MAPS",
+    title: "Our Clients - MAPS",
     label: "Our Clients",
     description: "Meet the organizations that trust MAPS for accurate calibration and instrument repair services."
-  },
-  portfolio: {
-    path: "/portfolio",
-    page: "portfolio",
-    title: "Our Portfolio – MAPS",
-    label: "Portfolio",
-    description: "Browse MAPS calibration, testing, equipment supply, rental, installation and training projects by category."
   },
   services: {
     path: "/services",
     page: "services",
-    title: "Services – MAPS",
+    title: "Services â€“ MAPS",
     label: "Services",
     description: "Explore MAPS calibration services for electrical, temperature, pressure, dimension, force, mass, torque, volume, airflow, acoustic, flow, optical, and analytical and gas instruments."
   },
   "service-consulting": {
     path: "/services/consulting",
     page: "service-consulting",
-    title: "Consulting Services – MAPS",
+    title: "Consulting Services â€“ MAPS",
     label: "Consulting Services",
     description: "Explore MAPS consulting services for measurement strategy, compliance readiness, instrument lifecycle management and audit support."
   },
   "service-training": {
     path: "/services/training",
     page: "service-training",
-    title: "Training & Teaching Services – MAPS",
+    title: "Training & Teaching Services â€“ MAPS",
     label: "Training & Teaching Services",
     description: "Explore MAPS technical training and teaching services covering calibration fundamentals, measurement uncertainty and ISO/IEC 17025 awareness."
   },
   "service-equipment-rental": {
     path: "/services/equipment-rental",
     page: "service-equipment-rental",
-    title: "Industrial Equipment Rental – MAPS",
+    title: "Industrial Equipment Rental â€“ MAPS",
     label: "Industrial Equipment Rental",
     description: "Rent calibrated electrical, pressure, temperature and dimensional instruments from MAPS for projects and temporary facilities."
   },
   "service-equipment-sales": {
     path: "/services/equipment-sales",
     page: "service-equipment-sales",
-    title: "Industrial Equipment Sales – MAPS",
+    title: "Industrial Equipment Sales â€“ MAPS",
     label: "Industrial Equipment Sales",
     description: "Source precision measurement instruments and industrial tools with technical selection, documentation and after-sales support from MAPS."
   },
   "service-calibration-manpower-support": {
     path: "/services/calibration-manpower-support",
     page: "service-calibration-manpower-support",
-    title: "Calibration Manpower Support – MAPS",
+    title: "Calibration Manpower Support â€“ MAPS",
     label: "Calibration Manpower Support",
     description: "Arrange experienced calibration engineers and technical personnel to support your laboratory and on-site calibration operations."
   },
   certificate: {
     path: "/certificate",
     page: "certificate",
-    title: "Certificate – MAPS",
+    title: "Certificate â€“ MAPS",
     label: "Our Certification",
     description: "View MAPS ISO/IEC 17025 certification, accreditation information, and verify a calibration certificate."
   },
   contact: {
     path: "/contact",
     page: "contact",
-    title: "Contact – MAPS",
+    title: "Contact â€“ MAPS",
     label: "Contact",
     description: "Contact MAPS in Kanchipuram for calibration, repair, technical support, and rental equipment services."
   },
   insights: {
     path: "/insights",
     page: "insights",
-    title: "Insights – MAPS",
+    title: "Insights â€“ MAPS",
     label: "Insights",
     description: "Practical calibration insights on ISO/IEC 17025, planning and instrument readiness from MAPS."
   },
   careers: {
     path: "/careers",
     page: "careers",
-    title: "Careers – MAPS",
+    title: "Careers â€“ MAPS",
     label: "Careers",
     description: "Explore career opportunities and the benefits of working with the MAPS calibration team."
   },
   products: {
     path: "/products",
     page: "products",
-    title: "Equipment & Rental – MAPS",
+    title: "Equipment & Rental â€“ MAPS",
     label: "Equipment & Rental",
     description: "Explore MAPS instrument rental and supply options for electrical, pressure, temperature and dimensional equipment."
   },
   "not-found": {
     path: "*",
     page: "not-found",
-    title: "Page Not Found – MAPS",
+    title: "Page Not Found â€“ MAPS",
     label: "Not Found",
     description: "The requested page could not be found."
   }
@@ -143,3 +136,4 @@ export const aboutText = [
 ];
 
 export const aboutMotto = "Metrology Excellence in Measurement & Calibration.";
+

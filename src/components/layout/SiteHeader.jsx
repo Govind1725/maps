@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { asset } from "../../data/assets";
 import { serviceNavigation } from "../../data/serviceNavigation";
@@ -6,8 +6,6 @@ import { useBodyLock } from "../../hooks/useBodyLock";
 import { ChevronIcon } from "../common/Icons";
 import ThemeToggle from "../common/ThemeToggle";
 import LanguageSwitcher from "../common/LanguageSwitcher";
-
-const isPortfolioPath = (pathname) => pathname.startsWith("/portfolio");
 
 function Caret() {
   return <ChevronIcon />;
@@ -39,7 +37,6 @@ export default function SiteHeader() {
 
   const isActive = (path) => pathname === path;
   const isAboutActive = pathname === "/about" || pathname === "/clients";
-  const isPortfolioActive = isPortfolioPath(pathname);
   const isServicesActive = pathname === "/services" || pathname.startsWith("/services/");
 
   return (
@@ -65,9 +62,6 @@ export default function SiteHeader() {
               <ul className="nav-list">
                 <li className="nav-item">
                   <Link className={`nav-link${isActive("/") ? " is-active" : ""}`} to="/">Home</Link>
-                </li>
-                <li className={`nav-item nav-item--portfolio${isPortfolioActive ? " is-active" : ""}`}>
-                  <Link className={`nav-link${isPortfolioActive ? " is-active" : ""}`} to="/portfolio">Portfolio</Link>
                 </li>
                 <li className="nav-item">
                   <Link className={`nav-link${isAboutActive ? " is-active" : ""}`} to="/about">

@@ -8,8 +8,6 @@ import { useReveal } from "./hooks/useReveal";
 
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const ClientsPage = lazy(() => import("./pages/ClientsPage"));
-const PortfolioPage = lazy(() => import("./pages/PortfolioPage"));
-const PortfolioDetailPage = lazy(() => import("./pages/PortfolioDetailPage"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage"));
 const CertificatePage = lazy(() => import("./pages/CertificatePage"));
 const ContactPage = lazy(() => import("./pages/ContactPage"));
@@ -36,8 +34,6 @@ function RoutedContent() {
       <Route path="/" element={<HomePage />} />
       <Route path="/about" element={<AboutPage />} />
       <Route path="/clients" element={<ClientsPage />} />
-      <Route path="/portfolio" element={<PortfolioPage />} />
-      <Route path="/portfolio/:projectId" element={<PortfolioDetailPage />} />
       <Route path="/services" element={<ServicesPage />} />
       <Route path="/services/consulting" element={<ConsultingServicePage />} />
       <Route path="/services/training" element={<TrainingServicePage />} />
@@ -52,7 +48,6 @@ function RoutedContent() {
       <Route path="/index.html" element={<LegacyRedirect to="/" />} />
       <Route path="/about.html" element={<LegacyRedirect to="/about" />} />
       <Route path="/clients.html" element={<LegacyRedirect to="/clients" />} />
-      <Route path="/portfolio.html" element={<LegacyRedirect to="/portfolio" />} />
       <Route path="/services.html" element={<LegacyRedirect to="/services" />} />
       <Route path="/certificate.html" element={<LegacyRedirect to="/certificate" />} />
       <Route path="/contact.html" element={<LegacyRedirect to="/contact" />} />
@@ -68,7 +63,7 @@ export default function App() {
   const routeKey = getRouteKey(location.pathname);
   const meta = routeMeta[routeKey] || {
     page: "not-found",
-    title: "Page Not Found – MAPS",
+    title: "Page Not Found - MAPS",
     description: "The requested MAPS page could not be found."
   };
 
@@ -110,7 +105,7 @@ export default function App() {
       <SiteHeader key={location.pathname} />
       <main id="content" ref={mainRef} tabIndex={-1}>
         <div className="route-view" key={location.pathname}>
-          <Suspense fallback={<div className="route-loading" role="status">Loading…</div>}>
+          <Suspense fallback={<div className="route-loading" role="status">Loading...</div>}>
             <RoutedContent />
           </Suspense>
         </div>

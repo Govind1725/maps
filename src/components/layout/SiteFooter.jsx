@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+﻿import { Link, useLocation } from "react-router-dom";
 import { asset } from "../../data/assets";
 import SocialLinks from "../common/SocialLinks";
 import { MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "../common/Icons";
@@ -7,7 +7,6 @@ const quickLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
-  { to: "/portfolio", label: "Portfolio" },
   { to: "/certificate", label: "Our Certification" },
   { to: "/contact", label: "Contact" },
   { to: "/insights", label: "Insights" },
@@ -96,7 +95,7 @@ export default function SiteFooter() {
         </div>
         <div className="footer-legal">
           <div className="container footer-legal-inner">
-            <span>Copyright © 2026 MAPS Instruments &amp; Industrial Services.</span>
+            <span>Copyright (c) 2026 MAPS Instruments &amp; Industrial Services.</span>
             <span>All Rights Reserved</span>
             <span>
               Designed By :{" "}
