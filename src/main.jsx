@@ -7,6 +7,7 @@ import "../assets/css/redesign.css";
 import "../assets/css/additions.css";
 import "../assets/css/lab-sections.css";
 import "../assets/css/calibration-showcase.css";
+import "../assets/css/industries-strip.css";
 import "../assets/css/theme.css";
 import "../assets/css/portfolio.css";
 
