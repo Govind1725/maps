@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { serviceNavigation } from "../../data/serviceNavigation";
+import { coreServiceOrder } from "../../data/coreServiceDetails";
 import { asset } from "../../data/assets";
 import { useBodyLock } from "../../hooks/useBodyLock";
 
@@ -57,6 +58,16 @@ export default function ServiceDrawer() {
             </li>
           ))}
         </ul>
+        <div className="drawer-core-services">
+          <p>Core Support Services</p>
+          <ul>
+            {coreServiceOrder.map((service) => (
+              <li key={service.slug}>
+                <Link to={service.path} onClick={close}>{service.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </aside>
     </>
   );

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
 import CtaBand from "../components/home/CtaBand";
@@ -9,7 +9,7 @@ import { careerBenefits, careerRoles } from "../data/additionsData";
 export default function CareersPage() {
   return (
     <>
-      <PageHero image="pages/techno-lab.jpg" title="Careers" subtitle="Build your career in measurement excellence" />
+      <PageHero image="/assets/hero/all-pages-hero.png" title="Careers" subtitle="Build your career in measurement excellence" />
       <section className="section maps-add-legal">
         <div className="container">
           <SectionHeading
@@ -47,7 +47,7 @@ export default function CareersPage() {
             ))}
           </div>
           <div className="maps-add-inline-cta reveal">
-            <span>Don’t see your role? Send us a note about your experience.</span>
+            <span>Donâ€™t see your role? Send us a note about your experience.</span>
             <Link className="button" to="/contact">
               <span>Send Your Resume</span>
               <ArrowIcon />
@@ -59,3 +59,4 @@ export default function CareersPage() {
     </>
   );
 }
+

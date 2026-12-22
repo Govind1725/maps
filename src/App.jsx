@@ -20,6 +20,7 @@ const ConsultingServicePage = lazy(() => import("./pages/ConsultingServicePage")
 const TrainingServicePage = lazy(() => import("./pages/TrainingServicePage"));
 const EquipmentRentalServicePage = lazy(() => import("./pages/EquipmentRentalServicePage"));
 const EquipmentSalesServicePage = lazy(() => import("./pages/EquipmentSalesServicePage"));
+const CalibrationManpowerSupportPage = lazy(() => import("./pages/CalibrationManpowerSupportPage"));
 const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function LegacyRedirect({ to }) {
@@ -42,6 +43,7 @@ function RoutedContent() {
       <Route path="/services/training" element={<TrainingServicePage />} />
       <Route path="/services/equipment-rental" element={<EquipmentRentalServicePage />} />
       <Route path="/services/equipment-sales" element={<EquipmentSalesServicePage />} />
+      <Route path="/services/calibration-manpower-support" element={<CalibrationManpowerSupportPage />} />
       <Route path="/certificate" element={<CertificatePage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/insights" element={<InsightsPage />} />

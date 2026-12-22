@@ -6,7 +6,7 @@ export const coreServiceDetails = {
     slug: "consulting",
     title: "Consulting Services",
     icon: "briefcase",
-    heroImage: "pages/lab-wide.webp",
+    heroImage: "home/precision-calibration-banner.png",
     introImage: "home/why-partner.jpg",
     heroSubtitle: "Independent metrology advice for measurement strategy, compliance and instrument lifecycle management.",
     introTitle: "Consulting",
@@ -102,8 +102,8 @@ export const coreServiceDetails = {
     slug: "training",
     title: "Training & Teaching Services",
     icon: "graduationCap",
-    heroImage: "pages/calibration-devices.jpg",
-    introImage: "pages/lab-wide.webp",
+    heroImage: "labs/ecl.png",
+    introImage: "home/precision-calibration-banner.png",
     heroSubtitle: "Structured technical training that builds confident, competent and audit-ready teams.",
     introTitle: "Training &",
     introHighlight: "Teaching Services",
@@ -198,8 +198,8 @@ export const coreServiceDetails = {
     slug: "equipment-rental",
     title: "Industrial Equipment Rental",
     icon: "package",
-    heroImage: "home/calibration-banner.png",
-    introImage: "pages/calibration-devices.jpg",
+    heroImage: "home/precision-calibration-banner.png",
+    introImage: "labs/ecl.png",
     heroSubtitle: "Calibrated, ready-to-use instruments for projects, shutdowns and temporary facilities.",
     introTitle: "Industrial Equipment",
     introHighlight: "Rental",
@@ -294,7 +294,7 @@ export const coreServiceDetails = {
     slug: "equipment-sales",
     title: "Industrial Equipment Sales",
     icon: "shoppingBag",
-    heroImage: "pages/techno-lab.jpg",
+    heroImage: "home/precision-calibration-banner.png",
     introImage: "home/why-partner.jpg",
     heroSubtitle: "Precision measurement instruments and industrial tools sourced, documented and supported by MAPS.",
     introTitle: "Industrial Equipment",
@@ -411,5 +411,11 @@ export const coreServiceOrder = [
     title: "Industrial Equipment Sales",
     icon: "shoppingBag",
     path: "/services/equipment-sales"
+  },
+  {
+    slug: "calibration-manpower-support",
+    title: "Calibration Manpower Support",
+    icon: "users",
+    path: "/services/calibration-manpower-support"
   }
 ];

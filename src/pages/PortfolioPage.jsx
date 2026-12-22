@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import CtaBand from "../components/home/CtaBand";
 import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
@@ -18,7 +18,7 @@ export default function PortfolioPage() {
   return (
     <>
       <PageHero
-        image="pages/portfolio.jpeg"
+        image="/assets/hero/all-pages-hero.png"
         title="Our Portfolio"
         subtitle="Showcasing Our Expertise in Calibration & Industrial Solutions"
       />
@@ -65,3 +65,4 @@ export default function PortfolioPage() {
     </>
   );
 }
+

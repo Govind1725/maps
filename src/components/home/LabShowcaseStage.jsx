@@ -4,23 +4,6 @@ import { asset } from "../../data/assets";
 import { labData } from "../../data/labData";
 import Glyph from "../common/Glyph";
 
-// Relevant existing MAPS website assets mapped per laboratory
-const labImages = {
-  ecl: "pages/calibration-devices.jpg",
-  thcl: "pages/techno-lab.jpg",
-  pcl: "pages/lab-wide.webp",
-  dcl: "home/calibration-banner.png",
-  fcl: "home/why-partner.jpg",
-  mcl: "home/about-1.jpg",
-  tocl: "home/about-2.jpg",
-  vcl: "home/hero-1.jpg",
-  afvcl: "home/hero-2.jpg",
-  aslcl: "home/hero-3.jpg",
-  fmc: "pages/calibration-devices.jpg",
-  olcl: "pages/techno-lab.jpg",
-  ccl: "pages/lab-wide.webp",
-};
-
 function getAllInstruments(lab) {
   return lab.categories.flatMap((cat) => cat.instruments);
 }
@@ -75,7 +58,7 @@ export default function LabShowcaseStage({
           const instruments = getAllInstruments(lab);
           const previewInstruments = instruments.slice(0, 5);
           const remainingCount = Math.max(0, instruments.length - previewInstruments.length);
-          const imgPath = labImages[lab.id] || lab.image;
+          const imgPath = lab.image || `labs/${lab.id}.png`;
 
           return (
             <article

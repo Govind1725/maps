@@ -58,7 +58,7 @@ const industries = [
   {
     id: "research-labs",
     title: "Research & Testing Labs",
-    image: "pages/techno-lab.jpg",
+    image: "labs/vcl.png",
   },
 ];
 

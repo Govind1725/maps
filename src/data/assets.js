@@ -1,10 +1,7 @@
-const imageModules = import.meta.glob([
-  "../../assets/images/**/*.{jpg,jpeg,png,webp,svg}",
-  "!../../assets/images/pages/anemometers.png"
-], {
+const imageModules = import.meta.glob("../../assets/images/**/*.{jpg,jpeg,png,webp,svg}", {
   eager: true,
   import: "default",
-  query: "?url"
+  query: "?url",
 });
 
 export function asset(path) {

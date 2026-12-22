@@ -5,22 +5,6 @@ import { rentalServices } from "../../data/siteData";
 import Glyph from "../common/Glyph";
 import SectionHeading from "../common/SectionHeading";
 
-const serviceImages = {
-  ecl: "pages/calibration-devices.jpg",
-  thcl: "pages/techno-lab.jpg",
-  pcl: "pages/lab-wide.webp",
-  dcl: "home/calibration-banner.png",
-  fcl: "home/why-partner.jpg",
-  mcl: "home/about-1.jpg",
-  tocl: "home/about-2.jpg",
-  vcl: "home/hero-1.jpg",
-  afvcl: "home/hero-2.jpg",
-  aslcl: "home/hero-3.jpg",
-  fmc: "pages/calibration-devices.jpg",
-  olcl: "pages/techno-lab.jpg",
-  ccl: "pages/lab-wide.webp",
-};
-
 function instrumentCount(service) {
   return service.groups.reduce((total, group) => {
     return total + (group.columns || []).reduce((sum, column) => sum + column.length, 0);
@@ -38,7 +22,7 @@ export default function ServicesShowcase() {
           highlight="Capabilities"
         >
           <p>
-            Thirteen accredited laboratories and a flexible rental fleet — covering the instruments
+            {serviceDetails.length} accredited laboratory disciplines and a flexible rental fleet — covering the instruments
             your teams rely on for accurate, compliant and repeatable measurement.
           </p>
         </SectionHeading>
@@ -49,7 +33,7 @@ export default function ServicesShowcase() {
               <div className="offer-media">
                 <img
                   className="offer-media-image"
-                  src={asset(serviceImages[service.id] || "pages/calibration-devices.jpg")}
+                  src={asset(`labs/${service.id}.png`)}
                   alt={service.name}
                   loading="lazy"
                   decoding="async"

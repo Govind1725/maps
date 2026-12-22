@@ -35,6 +35,15 @@ const services = [
     desc: "Precision instruments and industrial tools sourced, documented and supported by MAPS.",
     to: "/services/equipment-sales",
   },
+  {
+    id: "manpower",
+    icon: "users",
+    eyebrow: "Technical Support",
+    title: "Calibration Manpower Support",
+    desc: "Providing skilled calibration professionals for industrial, laboratory, and on-site calibration requirements.",
+    to: "/services/calibration-manpower-support",
+    buttonLabel: "Explore Service",
+  },
 ];
 
 export default function CoreServicesSection() {
@@ -94,7 +103,7 @@ export default function CoreServicesSection() {
 
               <div className="core-card-footer">
                 <Link className="button core-action" to={svc.to}>
-                  <span>Explore More</span>
+                  <span>{svc.buttonLabel || "Explore More"}</span>
                   <Glyph name="arrowRight" />
                 </Link>
                 <Link className="core-enquiry" to="/contact#enquiry">

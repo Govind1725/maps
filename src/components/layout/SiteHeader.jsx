@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { asset } from "../../data/assets";
+import { serviceNavigation } from "../../data/serviceNavigation";
 import { useBodyLock } from "../../hooks/useBodyLock";
 import { ChevronIcon } from "../common/Icons";
 import ThemeToggle from "../common/ThemeToggle";
@@ -94,6 +95,17 @@ export default function SiteHeader() {
                         <li><Link to="/services/training">Training &amp; Teaching Services</Link></li>
                         <li><Link to="/services/equipment-rental">Industrial Equipment Rental</Link></li>
                         <li><Link to="/services/equipment-sales">Industrial Equipment Sales</Link></li>
+                        <li><Link to="/services/calibration-manpower-support">Calibration Manpower Support</Link></li>
+                      </ul>
+                    </div>
+                    <div className="mega-column mega-column--disciplines">
+                      <p className="mega-disciplines-title">Calibration Lab Disciplines</p>
+                      <ul>
+                        {serviceNavigation.map((service) => (
+                          <li key={service.id}>
+                            <Link to={`/services#${service.id}`}>{service.name}</Link>
+                          </li>
+                        ))}
                       </ul>
                     </div>
                   </div>

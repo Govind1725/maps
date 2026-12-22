@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
 import { MailIcon, PhoneIcon, PinIcon, SendIcon } from "../components/common/Icons";
@@ -18,7 +18,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        image="pages/lab-wide.webp"
+        image="/assets/hero/all-pages-hero.png"
         title="Contact"
         subtitle="Contact us for any kind of help and support"
       />
@@ -107,3 +107,4 @@ export default function ContactPage() {
     </>
   );
 }
+

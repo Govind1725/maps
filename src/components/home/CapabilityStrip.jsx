@@ -1,28 +1,31 @@
-import Glyph from "../common/Glyph";
-
-const pillars = [
-  { icon: "zap", label: "Electrical Calibration", desc: "Lab & on-site testing" },
-  { icon: "target", label: "Temperature & Humidity", desc: "Traceable measurement" },
-  { icon: "layers", label: "Pressure & Force", desc: "Precision instruments" },
-  { icon: "cpu", label: "Dimension & Mass", desc: "Accredited standards" },
-  { icon: "award", label: "Flow & Air Velocity", desc: "Industrial applications" },
-  { icon: "building", label: "Testing & Common Lab", desc: "Complete support" },
-];
+import { Link } from "react-router-dom";
+import { labData } from "../../data/labData";
+import LabDisciplineIcon from "./LabDisciplineIcon";
 
 export default function CapabilityStrip() {
   return (
-    <section className="capability-strip">
-      <div className="container">
-        <div className="capability-grid reveal">
-          {pillars.map((item) => (
-            <div className="capability-pillar" key={item.label}>
-              <div className="capability-icon">
-                <Glyph name={item.icon} />
-              </div>
-              <div className="capability-copy">
-                <span>{item.label}</span>
-                <small>{item.desc}</small>
-              </div>
+    <section className="capability-strip" id="lab-disciplines">
+      <div className="capability-runway" aria-label="Accredited calibration lab disciplines">
+        <div className="capability-track">
+          {[0, 1].map((copy) => (
+            <div className="capability-track-group" key={copy} aria-hidden={copy === 1 ? "true" : undefined}>
+              {labData.map((lab) => (
+                <Link
+                  className="capability-pillar"
+                  key={`${copy}-${lab.id}`}
+                  to={`/services#${lab.id}`}
+                  tabIndex={copy === 1 ? -1 : undefined}
+                  title={`Explore ${lab.name}`}
+                >
+                  <div className="capability-icon">
+                    <LabDisciplineIcon name={lab.id} />
+                  </div>
+                  <div className="capability-copy">
+                    <span>{lab.name}</span>
+                    <small>{lab.tagline}</small>
+                  </div>
+                </Link>
+              ))}
             </div>
           ))}
         </div>

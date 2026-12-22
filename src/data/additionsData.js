@@ -9,7 +9,7 @@ export const insightArticles = [
     title: "Why ISO/IEC 17025 matters",
     excerpt:
       "What accreditation means for traceable, repeatable and internationally recognized calibration results.",
-    image: "pages/lab-wide.webp",
+    image: "home/precision-calibration-banner.png",
     paragraphs: [
       "ISO/IEC 17025:2017 sets the requirements for competent, impartial and consistent laboratory results. It covers the way a laboratory is managed as well as the technical conditions that influence measurement accuracy.",
       "For customers, accreditation means calibration certificates are supported by documented methods, suitable equipment, competent staff and an unbroken traceability chain.",
@@ -23,7 +23,7 @@ export const insightArticles = [
     title: "Building a practical calibration schedule",
     excerpt:
       "A simple way to plan intervals around instrument risk, usage and compliance requirements.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/ecl.png",
     paragraphs: [
       "A good calibration schedule starts with a complete asset register. Record each instrument, its location, its required accuracy and the process it supports.",
       "Critical instruments used for release decisions or safety checks usually need shorter intervals than general-purpose tools. Usage, environment and past stability should all influence the plan.",

@@ -1,6 +1,5 @@
 import HeroCarousel from "../components/home/HeroCarousel";
 import CapabilityStrip from "../components/home/CapabilityStrip";
-import LogoWall from "../components/home/LogoWall";
 import CalibrationBanner from "../components/home/CalibrationBanner";
 import { AboutIntro } from "../components/home/AboutIntro";
 import CoreServicesSection from "../components/home/CoreServicesSection";
@@ -10,6 +9,7 @@ import IndustryGrid from "../components/home/IndustryGrid";
 import HomeContactSection from "../components/home/HomeContactSection";
 import SectionHeading from "../components/common/SectionHeading";
 import { asset } from "../data/assets";
+import { labData } from "../data/labData";
 
 export default function HomePage() {
   return (
@@ -74,7 +74,7 @@ export default function HomePage() {
             <span>Established</span>
           </div>
           <div className="why-stat">
-            <strong>13</strong>
+            <strong>{labData.length}</strong>
             <span>Calibration Labs</span>
           </div>
           <div className="why-stat">
@@ -88,7 +88,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <LogoWall />
       <HomeContactSection />
     </>
   );

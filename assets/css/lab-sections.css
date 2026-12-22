@@ -1,14 +1,14 @@
-/* ============================================================
-   LAB SECTIONS — 13 Calibration Laboratory Redesign
+﻿/* ============================================================
+   LAB SECTIONS â€” 19 Calibration Laboratory Redesign
    Added: 2026-11
    ============================================================ */
 
-/* ── Wrapper ── */
+/* â”€â”€ Wrapper â”€â”€ */
 .lab-sections-wrapper {
   scroll-margin-top: var(--header-height, 72px);
 }
 
-/* ── Individual section ── */
+/* â”€â”€ Individual section â”€â”€ */
 .lab-section {
   padding: 96px 0;
   border-bottom: 1px solid var(--line, #e2e8f0);
@@ -22,7 +22,7 @@
   background: var(--surface, #f8fafc);
 }
 
-/* ── Header: number badge + title + enquire btn ── */
+/* â”€â”€ Header: number badge + title + enquire btn â”€â”€ */
 .lab-header {
   display: flex;
   align-items: center;
@@ -92,23 +92,34 @@
   height: 16px;
 }
 
-/* ── Hero: image left, copy right ── */
-.lab-hero {
-  display: grid;
-  grid-template-columns: 480px minmax(0, 1fr);
-  gap: 56px;
-  align-items: start;
-  margin-bottom: 56px;
+/* â”€â”€ Hero: image left, copy right â”€â”€ */
+/* ── Vertical flow layout ── */
+.lab-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
-.lab-hero-image {
+
+.lab-overview {
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Featured image */
+.lab-featured-image {
   position: relative;
   border-radius: 20px;
   overflow: hidden;
   box-shadow: var(--shadow-lg, 0 20px 48px -8px rgba(2, 6, 23, 0.18));
 }
-.lab-hero-image img {
+.lab-featured-image img {
   width: 100%;
-  height: 320px;
+  height: auto;
+  aspect-ratio: 16 / 6;
+  min-height: 240px;
+  max-height: 420px;
   object-fit: cover;
   display: block;
 }
@@ -135,18 +146,17 @@
   height: 14px;
 }
 
-/* Copy side */
+/* Copy */
 .lab-intro {
   color: var(--slate, #475569);
   font-size: 1rem;
   line-height: 1.85;
-  margin: 0 0 24px;
+  margin: 0;
 }
 .lab-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
-  margin-bottom: 20px;
+  gap: 14px 28px;
 }
 .lab-meta-item {
   display: flex;
@@ -169,14 +179,13 @@
   background: var(--surface, #f8fafc);
   border: 1px solid var(--line, #e2e8f0);
   display: inline-block;
+  width: fit-content;
 }
 .lab-category-count span {
   color: var(--primary, #2563eb);
   font-weight: 700;
   font-size: 1rem;
 }
-
-/* ── Category cards grid ── */
 .lab-categories {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -250,7 +259,7 @@
   margin-top: 2px;
 }
 
-/* ── CTA bar at bottom of each lab ── */
+/* â”€â”€ CTA bar at bottom of each lab â”€â”€ */
 .lab-cta-bar {
   display: flex;
   align-items: center;
@@ -294,79 +303,102 @@
   background: rgba(255, 255, 255, 0.08) !important;
 }
 
-/* ── Responsive ── */
-@media (max-width: 1100px) {
-  .lab-hero {
-    grid-template-columns: 380px minmax(0, 1fr);
-    gap: 40px;
+
+
+/* ── Featured gallery (slow right-to-left) ── */
+.lab-gallery {
+  width: 100%;
+}
+.lab-gallery-viewport {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg, 0 20px 48px -8px rgba(2, 6, 23, 0.18));
+  background: #e9eef5;
+}
+.lab-gallery-track {
+  display: flex;
+  gap: 14px;
+  padding: 0;
+  width: max-content;
+  animation: lab-gallery-scroll 45s linear infinite;
+  will-change: transform;
+}
+.lab-gallery-slide {
+  position: relative;
+  flex: 0 0 clamp(180px, 22vw, 300px);
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #dfe8f2;
+  aspect-ratio: 4 / 3;
+}
+.lab-gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.lab-gallery-slide.is-placeholder {
+  border: 1.5px dashed #b8cbe2;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef4fa 100%);
+}
+.lab-gallery-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #6a7f96;
+  text-align: center;
+  padding: 16px;
+}
+.lab-gallery-placeholder svg {
+  width: 32px;
+  height: 32px;
+  opacity: 0.85;
+}
+.lab-gallery-placeholder span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.lab-gallery-slide .lab-hero-badge {
+  bottom: 12px;
+  left: 12px;
+}
+
+@keyframes lab-gallery-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 720px) {
+  .lab-gallery-slide {
+    flex-basis: min(62vw, 240px);
   }
-  .lab-categories {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .lab-gallery-track {
+    gap: 10px;
+    animation-duration: 36s;
   }
 }
 
-@media (max-width: 900px) {
-  .lab-hero {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .lab-hero-image img {
-    height: 260px;
-  }
+/* Static single-image (reduced size) */
+.lab-gallery-static {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg, 0 20px 48px -8px rgba(2, 6, 23, 0.18));
+  background: #e9eef5;
+  max-width: 760px;
 }
-
-@media (max-width: 768px) {
-  .lab-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-  }
-  .lab-enquire-btn {
-    width: 100%;
-    justify-content: center;
-  }
-  .lab-categories {
-    grid-template-columns: 1fr;
-  }
-  .lab-cta-bar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 24px 20px;
-  }
-  .lab-number {
-    font-size: 2.5rem;
-  }
+.lab-gallery-static .lab-gallery-slide {
+  aspect-ratio: 16 / 9;
+  max-height: 420px;
 }
-
-@media (max-width: 640px) {
-  .lab-section {
-    padding: 64px 0;
-  }
-  .lab-hero-image img {
-    height: 220px;
-  }
-  .lab-cat-card {
-    padding: 18px;
-  }
-  .lab-cta-actions {
-    flex-direction: column;
-    width: 100%;
-  }
-  .lab-cta-actions .btn-primary,
-  .lab-cta-actions .btn-ghost {
-    width: 100%;
-    justify-content: center;
-  }
-}
-
-@media (max-width: 480px) {
-  .lab-header-left {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-  .lab-number {
-    font-size: 2rem;
-    min-width: auto;
-  }
+.lab-gallery-static .lab-gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }

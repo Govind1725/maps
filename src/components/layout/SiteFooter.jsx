@@ -19,7 +19,8 @@ const footerServices = [
   { to: "/services/consulting", label: "Consulting Services" },
   { to: "/services/training", label: "Training & Teaching Services" },
   { to: "/services/equipment-rental", label: "Industrial Equipment Rental" },
-  { to: "/services/equipment-sales", label: "Industrial Equipment Sales" }
+  { to: "/services/equipment-sales", label: "Industrial Equipment Sales" },
+  { to: "/services/calibration-manpower-support", label: "Calibration Manpower Support" }
 ];
 
 const whatsappHref =

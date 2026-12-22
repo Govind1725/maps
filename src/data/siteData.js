@@ -62,6 +62,13 @@ export const routeMeta = {
     label: "Industrial Equipment Sales",
     description: "Source precision measurement instruments and industrial tools with technical selection, documentation and after-sales support from MAPS."
   },
+  "service-calibration-manpower-support": {
+    path: "/services/calibration-manpower-support",
+    page: "service-calibration-manpower-support",
+    title: "Calibration Manpower Support – MAPS",
+    label: "Calibration Manpower Support",
+    description: "Arrange experienced calibration engineers and technical personnel to support your laboratory and on-site calibration operations."
+  },
   certificate: {
     path: "/certificate",
     page: "certificate",
@@ -115,7 +122,7 @@ export const rentalServices = [
   "Pressure Lab",
   "Mechanical Lab",
   "Dimension Calibration Lab",
-  "Common Calibration Lab",
+  "Analytical & Water Quality Measurement Lab",
   "Air Flow & Velocity Calibration Lab"
 ];
 

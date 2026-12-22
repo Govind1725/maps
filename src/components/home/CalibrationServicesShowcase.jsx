@@ -23,7 +23,7 @@ export default function CalibrationServicesShowcase() {
         {/* Left Column: Heading, Description, Controls & Pill Indicators */}
         <div className="cal-showcase-left reveal">
           <span className="cal-showcase-eyebrow">
-            13 Accredited Laboratories · {String(activeIndex + 1).padStart(2, "0")} /{" "}
+            {total} Accredited Laboratory Disciplines · {String(activeIndex + 1).padStart(2, "0")} /{" "}
             {String(total).padStart(2, "0")}
           </span>
           <h2 className="cal-showcase-title">Calibration Services</h2>

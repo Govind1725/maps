@@ -30,7 +30,7 @@ export const portfolioProjects = [
     category: "calibration",
     description:
       "Placeholder entry for a future calibration case study. Approved project details and photographs will be added here.",
-    image: "pages/lab-wide.webp",
+    image: "labs/pcl.png",
     client: "Available on request",
     industry: "To be confirmed",
     location: "To be confirmed",
@@ -39,8 +39,8 @@ export const portfolioProjects = [
     services: ["Calibration Services"],
     equipment: ["Project equipment list to be confirmed"],
     gallery: [
-      { image: "pages/lab-wide.webp", caption: galleryNote },
-      { image: "pages/calibration-devices.jpg", caption: galleryNote }
+      { image: "labs/pcl.png", caption: galleryNote },
+      { image: "labs/ecl.png", caption: galleryNote }
     ]
   },
   {
@@ -50,7 +50,7 @@ export const portfolioProjects = [
     category: "testing",
     description:
       "Placeholder entry for a future testing and inspection case study. Approved project details and photographs will be added here.",
-    image: "pages/techno-lab.jpg",
+    image: "labs/pcl.png",
     client: "Available on request",
     industry: "To be confirmed",
     location: "To be confirmed",
@@ -59,7 +59,7 @@ export const portfolioProjects = [
     services: ["Industrial Testing & Inspection"],
     equipment: ["Project equipment list to be confirmed"],
     gallery: [
-      { image: "pages/techno-lab.jpg", caption: galleryNote },
+      { image: "labs/dcl.png", caption: galleryNote },
       { image: "home/why-partner.jpg", caption: galleryNote }
     ]
   },
@@ -70,7 +70,7 @@ export const portfolioProjects = [
     category: "sales",
     description:
       "Placeholder entry for a future equipment supply case study. Approved project details and photographs will be added here.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/ecl.png",
     client: "Available on request",
     industry: "To be confirmed",
     location: "To be confirmed",
@@ -79,7 +79,7 @@ export const portfolioProjects = [
     services: ["Equipment Sales & Supply"],
     equipment: ["Project equipment list to be confirmed"],
     gallery: [
-      { image: "pages/calibration-devices.jpg", caption: galleryNote },
+      { image: "labs/ecl.png", caption: galleryNote },
       { image: "pages/portfolio.jpeg", caption: galleryNote }
     ]
   },
@@ -120,7 +120,7 @@ export const portfolioProjects = [
     equipment: ["Project equipment list to be confirmed"],
     gallery: [
       { image: "home/about-1.jpg", caption: galleryNote },
-      { image: "pages/techno-lab.jpg", caption: galleryNote }
+      { image: "labs/thcl.png", caption: galleryNote }
     ]
   },
   {
@@ -140,7 +140,7 @@ export const portfolioProjects = [
     equipment: ["Project equipment list to be confirmed"],
     gallery: [
       { image: "home/why-partner.jpg", caption: galleryNote },
-      { image: "pages/lab-wide.webp", caption: galleryNote }
+      { image: "labs/avcl.png", caption: galleryNote }
     ]
   }
 ];

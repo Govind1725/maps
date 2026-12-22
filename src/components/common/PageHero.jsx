@@ -1,12 +1,25 @@
 import { asset } from "../../data/assets";
 
-export default function PageHero({ image, title, subtitle }) {
+function resolveHeroImage(image) {
+  if (!image) return "";
+  if (/^(https?:)?\/\//.test(image) || image.startsWith("/") || image.startsWith("data:")) {
+    return image;
+  }
+  return asset(image);
+}
+
+export default function PageHero({ image, title, subtitle, actions }) {
+  const bg = resolveHeroImage(image);
   return (
-    <section className={`page-hero${subtitle ? " page-hero--contact" : ""}`} style={{ backgroundImage: `url("${asset(image)}")` }}>
-      {subtitle ? (
-        <div>
+    <section
+      className={`page-hero${subtitle ? " page-hero--contact" : ""}${actions ? " page-hero--actions" : ""}`}
+      style={{ backgroundImage: `url("${bg}")` }}
+    >
+      {subtitle || actions ? (
+        <div className="page-hero-content">
           <h1>{title}</h1>
-          <p>{subtitle}</p>
+          {subtitle ? <p>{subtitle}</p> : null}
+          {actions ? <div className="page-hero-actions">{actions}</div> : null}
         </div>
       ) : (
         <h1>{title}</h1>

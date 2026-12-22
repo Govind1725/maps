@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
 import { ArrowIcon } from "../components/common/Icons";
@@ -6,7 +6,7 @@ import { ArrowIcon } from "../components/common/Icons";
 export default function NotFoundPage() {
   return (
     <>
-      <PageHero image="pages/lab-wide.webp" title="Page Not Found" />
+      <PageHero image="/assets/hero/all-pages-hero.png" title="Page Not Found" />
       <section className="section">
         <SectionHeading
           className="container"
@@ -21,3 +21,4 @@ export default function NotFoundPage() {
     </>
   );
 }
+

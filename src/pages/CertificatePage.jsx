@@ -1,4 +1,4 @@
-import PageHero from "../components/common/PageHero";
+﻿import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
 import ProcurementSection from "../components/home/ProcurementSection";
 import CertificateVerificationSection from "../components/additions/CertificateVerificationSection";
@@ -13,7 +13,7 @@ const accreditationItems = [
 export default function CertificatePage() {
   return (
     <>
-      <PageHero image="pages/lab-wide.webp" title="Certificate" />
+      <PageHero image="/assets/hero/all-pages-hero.png" title="Certificate" />
       <section className="section">
         <div className="container">
           <SectionHeading
@@ -40,3 +40,4 @@ export default function CertificatePage() {
     </>
   );
 }
+

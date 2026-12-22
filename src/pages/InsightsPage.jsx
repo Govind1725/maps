@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import PageHero from "../components/common/PageHero";
 import SectionHeading from "../components/common/SectionHeading";
 import CtaBand from "../components/home/CtaBand";
@@ -9,7 +9,7 @@ import { insightArticles } from "../data/additionsData";
 export default function InsightsPage() {
   return (
     <>
-      <PageHero image="pages/lab-wide.webp" title="Insights" subtitle="Calibration knowledge for confident decisions" />
+      <PageHero image="/assets/hero/all-pages-hero.png" title="Insights" subtitle="Calibration knowledge for confident decisions" />
       <section className="section maps-add-legal">
         <div className="container">
           <SectionHeading
@@ -31,7 +31,7 @@ export default function InsightsPage() {
                 <div>
                   <span className="maps-add-article-meta">
                     <span>{article.category}</span>
-                    <span aria-hidden="true">•</span>
+                    <span aria-hidden="true">â€¢</span>
                     <span>{article.readTime}</span>
                   </span>
                   <h2>{article.title}</h2>
@@ -56,3 +56,4 @@ export default function InsightsPage() {
     </>
   );
 }
+

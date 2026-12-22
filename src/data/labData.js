@@ -1,4 +1,4 @@
-// labData.js — enriched 13-lab data with categories, intros and image keys
+﻿// labData.js - enriched lab data with categories, intros and image keys
 // Images come from existing assets; we reference by path string.
 
 export const labData = [
@@ -9,7 +9,9 @@ export const labData = [
     tagline: "Full-spectrum electrical measurement and testing",
     intro:
       "Our ISO/IEC 17025:2017 accredited Electrical Calibration Laboratory provides traceable calibration for the complete range of electrical measuring instruments, testing equipment and high-voltage systems used in industrial, utility and research environments.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/ecl.png",
+    gallerySlots: 5,
+
     categories: [
       {
         heading: "Electrical Measuring Instruments",
@@ -115,7 +117,8 @@ export const labData = [
     tagline: "Traceable thermal and environmental measurement",
     intro:
       "The Temperature & Humidity Calibration Laboratory covers the full thermal range from cryogenic to furnace temperatures, calibrating sensors, transmitters and environmental chambers to international standards.",
-    image: "pages/techno-lab.jpg",
+    image: "labs/thcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Temperature Sensors & Transmitters",
@@ -142,7 +145,7 @@ export const labData = [
         instruments: [
           "Hygrometer",
           "Humidity Sensor",
-          "Humidity Chambers – Multipoint",
+          "Humidity Chambers â€“ Multipoint",
           "Walking Chamber Calibration",
         ],
       },
@@ -165,13 +168,13 @@ export const labData = [
           "Furnaces",
           "BOD Incubators",
           "Incubators",
-          "Ovens – Single Point",
-          "Oven – Multipoint",
+          "Ovens â€“ Single Point",
+          "Oven â€“ Multipoint",
           "Water Baths",
           "Freezers / Deep Freezers",
-          "Deep Freezers – Multipoint",
-          "Refrigerator – Multipoint",
-          "Furnaces – Multipoint",
+          "Deep Freezers â€“ Multipoint",
+          "Refrigerator â€“ Multipoint",
+          "Furnaces â€“ Multipoint",
           "Auto Claves",
           "Melting Point Apparatus",
           "Hot Plate Calibration",
@@ -186,7 +189,8 @@ export const labData = [
     tagline: "Precision pressure measurement across all ranges",
     intro:
       "From sub-mbar differential pressures to high-pressure hydraulic systems, our Pressure Calibration Laboratory delivers traceable results for gauges, transmitters, transducers, safety valves and dead-weight testers.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/pcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Pressure Gauges & Indicators",
@@ -265,7 +269,8 @@ export const labData = [
     tagline: "Comprehensive dimensional metrology for precision parts",
     intro:
       "Our Dimensional Calibration Laboratory offers the most extensive scope of any calibration service in the region, covering gauges, micrometers, CMMs, surface texture, angular measurements and optical instruments.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/dcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Gauge Blocks & Standards",
@@ -400,7 +405,8 @@ export const labData = [
     tagline: "Accurate force measurement for industrial applications",
     intro:
       "The Force Calibration Laboratory calibrates load cells, force gauges and testing machines up to high-capacity industrial levels using traceable deadweight and transfer standard methods.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/fcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Load Cells & Force Transducers",
@@ -446,9 +452,9 @@ export const labData = [
         heading: "Universal Testing Machines",
         icon: "shield",
         instruments: [
-          "UTM – Universal Testing Machine",
-          "TTM – Tensile Testing Machine",
-          "CTM – Compression Testing Machine",
+          "UTM â€“ Universal Testing Machine",
+          "TTM â€“ Tensile Testing Machine",
+          "CTM â€“ Compression Testing Machine",
           "Creep Testing Machine",
         ],
       },
@@ -461,7 +467,8 @@ export const labData = [
     tagline: "Traceable mass and weighing balance calibration",
     intro:
       "Our Mass & Weighing Scale Calibration Laboratory is equipped with precision mass comparators and reference weights covering all OIML accuracy classes, ensuring traceability for laboratory balances and industrial weighing systems.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/mcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "OIML Class Weights",
@@ -507,7 +514,8 @@ export const labData = [
     tagline: "Precision torque calibration for fastening tools",
     intro:
       "The Torque Calibration Laboratory provides traceable calibration for all types of torque wrenches, screwdrivers, multipliers and transducers used in automotive, aerospace and industrial assembly.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/tocl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Torque Wrenches",
@@ -520,7 +528,7 @@ export const labData = [
           "Pneumatic Torque Wrench",
           "Hydraulic Torque Wrench",
           "Electric Torque Wrench",
-          "Torque Wrench (Type I & II – Digital, Analog & Dial)",
+          "Torque Wrench (Type I & II â€“ Digital, Analog & Dial)",
         ],
       },
       {
@@ -551,7 +559,8 @@ export const labData = [
     tagline: "Accurate volumetric measurement for laboratory glassware",
     intro:
       "The Volume Calibration Laboratory calibrates all classes of laboratory glassware and volumetric instruments, ensuring accurate liquid measurements for pharmaceutical, chemical and food testing environments.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/vcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Pipettes & Dispensing",
@@ -586,7 +595,8 @@ export const labData = [
     tagline: "Wind speed and airflow measurement calibration",
     intro:
       "Our Air Flow & Velocity Calibration Laboratory offers traceable calibration services for all types of anemometers and airflow measurement instruments used in HVAC, environmental monitoring and industrial processes.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/afvcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Anemometers",
@@ -611,7 +621,8 @@ export const labData = [
     tagline: "Sound level and noise measurement calibration",
     intro:
       "The Acoustic & Sound Level Calibration Laboratory provides traceable calibration for sound level meters, noise dosimeters and related instruments, supporting occupational health compliance and environmental noise monitoring.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/aslcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Sound Measurement Instruments",
@@ -634,7 +645,8 @@ export const labData = [
     tagline: "Liquid and gas flow measurement calibration",
     intro:
       "Our Flow Meter Calibration service covers a wide range of liquid and gas flow measurement devices, providing accurate traceable calibration for water, fuel, air and process gas meters used across industrial sectors.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/fmc.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Liquid Flow Meters",
@@ -662,7 +674,8 @@ export const labData = [
     tagline: "Light measurement and photometric calibration",
     intro:
       "The Optical & LUX Calibration Laboratory provides traceable calibration for light measurement instruments, ensuring compliance with lighting standards for workplaces, industrial facilities and safety inspections.",
-    image: "pages/calibration-devices.jpg",
+    image: "labs/olcl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Light & Illuminance Meters",
@@ -678,11 +691,12 @@ export const labData = [
   {
     id: "ccl",
     number: "13",
-    name: "Common Calibration Lab",
+    name: "Analytical & Water Quality Measurement Lab",
     tagline: "Chemical and analytical instrument calibration",
     intro:
-      "The Common Calibration Laboratory handles analytical and chemical measurement instruments, providing traceable calibration for pH meters and conductivity meters used across laboratories, water treatment and process industries.",
-    image: "pages/techno-lab.jpg",
+      "The Analytical & Water Quality Measurement Laboratory handles analytical and chemical measurement instruments, providing traceable calibration for pH meters and conductivity meters used across laboratories, water treatment and process industries.",
+    image: "labs/ccl.png",
+    gallerySlots: 5,
     categories: [
       {
         heading: "Analytical Instruments",
@@ -694,4 +708,299 @@ export const labData = [
       },
     ],
   },
+  {
+    id: "avcl",
+    number: "14",
+    name: "Acceleration / Vibration Calibration Lab",
+    tagline: "Vibration, shock and accelerometer calibration",
+    intro:
+      "The Acceleration & Vibration Calibration Laboratory provides traceable calibration for accelerometers, vibration meters and dynamic measurement systems used in condition monitoring, structural testing and industrial machinery.",
+    image: "labs/avcl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "Accelerometers & Vibration Sensors",
+        icon: "target",
+        instruments: [
+          "Accelerometer",
+          "Triaxial Accelerometer",
+          "Piezoelectric Accelerometer",
+          "MEMS Accelerometer",
+          "Shock Accelerometer",
+          "Vibration Transducer",
+          "Seismic Sensor",
+        ],
+      },
+      {
+        heading: "Vibration Meters & Analyzers",
+        icon: "cpu",
+        instruments: [
+          "Vibration Meter",
+          "Vibration Analyzer",
+          "FFT Analyzer",
+          "Machine Vibration Monitor",
+          "Portable Vibration Meter",
+          "Condition Monitoring System",
+        ],
+      },
+      {
+        heading: "Vibration Calibration Equipment",
+        icon: "shield",
+        instruments: [
+          "Vibration Calibrator",
+          "Electrodynamic Shaker",
+          "Reference Calibration Accelerometer",
+          "Shock Calibration System",
+        ],
+      },
+      {
+        heading: "Balancing & Dynamic Test Systems",
+        icon: "layers",
+        instruments: [
+          "Balancing Machine",
+          "Dynamic Balancing Instrument",
+          "Vibration Controller",
+        ],
+      },
+    ],
+  },
+  {
+    id: "dencl",
+    number: "15",
+    name: "Density Calibration Lab",
+    tagline: "Density and specific gravity instrument calibration",
+    intro:
+      "The Density Calibration Laboratory offers traceable calibration for hydrometers, density meters and specific-gravity instruments supporting petrochemical, pharmaceutical, food and laboratory quality control.",
+    image: "labs/dencl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "Hydrometers & Density Instruments",
+        icon: "layers",
+        instruments: [
+          "Hydrometer",
+          "Specific Gravity Hydrometer",
+          "Baume Hydrometer",
+          "API Gravity Hydrometer",
+          "Alcohol Hydrometer",
+          "Thermohydrometer",
+          "Digital Density Meter",
+        ],
+      },
+      {
+        heading: "Reference & Glassware Standards",
+        icon: "shield",
+        instruments: [
+          "Density Standard",
+          "Pycnometer",
+          "Standard Density Balls",
+          "Bulk Density Cylinder",
+          "Specific Gravity Bottle",
+        ],
+      },
+      {
+        heading: "Process Density Measurement",
+        icon: "cpu",
+        instruments: [
+          "Inline Density Meter",
+          "Process Density Transmitter",
+          "Coriolis Density Meter",
+          "Viscosity / Density Meter",
+        ],
+      },
+    ],
+  },
+  {
+    id: "hvcl",
+    number: "16",
+    name: "High Voltage Calibration Lab",
+    tagline: "High-voltage measurement and test equipment calibration",
+    intro:
+      "The High Voltage Calibration Laboratory calibrates HV dividers, probes, testers and insulation diagnostic equipment used in power generation, transmission, substations and electrical safety testing.",
+    image: "labs/hvcl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "High Voltage Measuring Instruments",
+        icon: "zap",
+        instruments: [
+          "High Voltage Divider",
+          "HV Probe",
+          "High Voltage Voltmeter",
+          "High Voltage Tester",
+          "HV AC/DC Measurement System",
+          "Peak Voltmeter",
+          "Electrostatic Voltmeter",
+        ],
+      },
+      {
+        heading: "Insulation & Dielectric Test Equipment",
+        icon: "shield",
+        instruments: [
+          "Insulation Tester / Megger",
+          "Hipot Tester",
+          "Dielectric Strength Tester",
+          "Partial Discharge Testing Kit",
+          "Tan Delta Testing Kit",
+          "Insulation Resistance Tester",
+          "Transformer Oil Dielectric Tester",
+        ],
+      },
+      {
+        heading: "Power System Diagnostic Equipment",
+        icon: "cpu",
+        instruments: [
+          "Transformer Turns Ratio Tester",
+          "Transformer Frequency Response Analyzer",
+          "CT Analyzer",
+          "Cable Fault Locating System",
+          "Surge Arrester Tester",
+          "High Voltage Source / Measure",
+        ],
+      },
+    ],
+  },
+  {
+    id: "rfcl",
+    number: "17",
+    name: "RF & Power Calibration Lab",
+    tagline: "RF, microwave and power measurement calibration",
+    intro:
+      "The RF & Power Calibration Laboratory supports traceable calibration of RF power meters, signal generators, spectrum analyzers and microwave test equipment for telecommunications, broadcasting and electronic manufacturing.",
+    image: "labs/rfcl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "RF Power Measurement",
+        icon: "zap",
+        instruments: [
+          "RF Power Meter",
+          "RF Power Sensor",
+          "Peak Power Meter",
+          "Power Sensor Calibration",
+          "RF Millivoltmeter",
+          "Directional Power Meter",
+        ],
+      },
+      {
+        heading: "Signal & Frequency Test Equipment",
+        icon: "cpu",
+        instruments: [
+          "Signal Generator",
+          "RF Signal Generator",
+          "Network Analyzer",
+          "Spectrum Analyzer",
+          "Vector Signal Analyzer",
+        ],
+      },
+      {
+        heading: "RF Standards & Accessories",
+        icon: "shield",
+        instruments: [
+          "RF Reference Standard",
+          "Attenuator",
+          "RF Load / Termination",
+          "Directional Coupler",
+          "Power Divider",
+          "RF Cable Assembly",
+        ],
+      },
+    ],
+  },
+  {
+    id: "srcl",
+    number: "18",
+    name: "Speed / RPM Calibration Lab",
+    tagline: "Rotational speed and tachometer calibration",
+    intro:
+      "The Speed / RPM Calibration Laboratory provides traceable calibration for tachometers, speed sensors and rotational speed measuring devices used in rotating machinery, automotive, textile and process industries.",
+    image: "labs/srcl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "Tachometers & Speed Indicators",
+        icon: "target",
+        instruments: [
+          "Contact Tachometer",
+          "Non-Contact Tachometer",
+          "Digital Tachometer",
+          "Analog Tachometer",
+          "Handheld Tachometer",
+          "Panel Tachometer",
+          "Speed Indicator",
+        ],
+      },
+      {
+        heading: "Speed Sensors & Pickups",
+        icon: "cpu",
+        instruments: [
+          "Magnetic Pickup",
+          "Proximity Speed Sensor",
+          "Photoelectric Speed Sensor",
+          "Hall Effect Speed Sensor",
+          "Rotary Encoder",
+          "RPM Transmitter",
+        ],
+      },
+      {
+        heading: "Speed Calibration Standards",
+        icon: "shield",
+        instruments: [
+          "Stroboscope",
+          "Reference Tachometer",
+          "Speed Calibrator",
+          "Rotational Speed Standard",
+        ],
+      },
+    ],
+  },
+  {
+    id: "tfcl",
+    number: "19",
+    name: "Time & Frequency Calibration Lab",
+    tagline: "Precision time, frequency and timer calibration",
+    intro:
+      "The Time & Frequency Calibration Laboratory delivers traceable calibration for frequency counters, timers, stopwatches and time references used in electronics, telecommunications and quality assurance.",
+    image: "labs/tfcl.png",
+    gallerySlots: 5,
+    categories: [
+      {
+        heading: "Timers & Timekeeping Instruments",
+        icon: "clock",
+        instruments: [
+          "Stopwatch",
+          "Digital Timer",
+          "Time Totalizer",
+          "Timer / Counter",
+          "Process Timer",
+          "Time Relay",
+          "Chronometer",
+        ],
+      },
+      {
+        heading: "Frequency Measurement Instruments",
+        icon: "cpu",
+        instruments: [
+          "Frequency Counter",
+          "Universal Counter",
+          "Frequency Meter",
+          "Function Generator",
+          "Signal Generator",
+          "Oscilloscope Frequency Reference",
+        ],
+      },
+      {
+        heading: "Time & Frequency Standards",
+        icon: "shield",
+        instruments: [
+          "GPS Disciplined Oscillator",
+          "Rubidium Frequency Standard",
+          "Quartz Frequency Standard",
+          "Reference Frequency Standard",
+          "Time Code Generator",
+        ],
+      },
+    ],
+  },
 ];
+

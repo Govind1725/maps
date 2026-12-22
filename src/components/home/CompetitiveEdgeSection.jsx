@@ -4,7 +4,7 @@ import SocialLinks from "../common/SocialLinks";
 
 const advantages = [
   "Accredited, traceable calibration procedures",
-  "Experienced specialists across 13 laboratory disciplines",
+  "Experienced specialists across 19 laboratory disciplines",
   "Clear documentation and reliable turnaround times",
   "Regional coverage across KSA, UAE and the Middle East",
 ];

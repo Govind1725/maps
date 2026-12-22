@@ -10,7 +10,15 @@ export function AboutIntro() {
         className="about-copy reveal reveal-left"
         align="start"
         eyebrow="About"
-        title="MAPS Instruments"
+        title={
+          <>
+            <span style={{ color: "#022c7b" }}>M</span>
+            <span style={{ color: "#e9020b" }}>A</span>
+            <span style={{ color: "#022c7b" }}>P</span>
+            <span style={{ color: "#022c7b" }}>S</span>
+            <span style={{ color: "#022c7b" }}> Instruments</span>
+          </>
+        }
         highlight="& Industrial Services"
       >
         {aboutText.map((paragraph) => (

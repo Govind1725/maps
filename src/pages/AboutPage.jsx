@@ -1,4 +1,4 @@
-import PageHero from "../components/common/PageHero";
+﻿import PageHero from "../components/common/PageHero";
 import { AboutIntro, BrandStrip } from "../components/home/AboutIntro";
 import SectionHeading from "../components/common/SectionHeading";
 import { asset } from "../data/assets";
@@ -8,7 +8,7 @@ import CtaBand from "../components/home/CtaBand";
 export default function AboutPage() {
   return (
     <>
-      <PageHero image="pages/techno-lab.jpg" title="About" />
+      <PageHero image="/assets/hero/all-pages-hero.png" title="About" />
       <section className="section about-intro">
         <AboutIntro />
       </section>
@@ -23,7 +23,7 @@ export default function AboutPage() {
           <div className="vision-grid">
             <div className="vision-card reveal reveal-left">
               <h3>Our Vision</h3>
-              <p>To be the region’s leading calibration laboratory, recognized for excellence in quality, innovation, and customer satisfaction, empowering clients with accurate and reliable calibration services.</p>
+              <p>To be the regionâ€™s leading calibration laboratory, recognized for excellence in quality, innovation, and customer satisfaction, empowering clients with accurate and reliable calibration services.</p>
             </div>
             <div className="vision-card reveal reveal-right">
               <h3>Our Mission</h3>
@@ -32,7 +32,7 @@ export default function AboutPage() {
           </div>
           <img
             className="vision-image reveal reveal-zoom"
-            src={asset("pages/lab-wide.webp")}
+            src={asset("labs/pcl.png")}
             alt="MAPS laboratory"
             width="1600"
             height="900"
@@ -44,7 +44,7 @@ export default function AboutPage() {
         <div className="container values-grid">
           <img
             className="values-image reveal reveal-left"
-            src={asset("pages/calibration-devices.jpg")}
+            src={asset("labs/ecl.png")}
             alt="Calibration devices and equipment"
             width="800"
             height="640"
@@ -77,3 +77,4 @@ export default function AboutPage() {
     </>
   );
 }
+

@@ -590,13 +590,181 @@ export const serviceDetails = [
   },
   {
     id: "ccl",
-    name: "Common Calibration Lab",
+    name: "Analytical & Water Quality Measurement Lab",
     groups: [
       {
         columns: [
           [
             "pH Meter",
             "Conductivity meter",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "avcl",
+    name: "Acceleration / Vibration Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "Accelerometer",
+            "Triaxial Accelerometer",
+            "Piezoelectric Accelerometer",
+            "MEMS Accelerometer",
+            "Shock Accelerometer",
+            "Vibration Transducer",
+            "Seismic Sensor",
+            "Vibration Calibrator",
+          ],
+          [
+            "Vibration Meter",
+            "Vibration Analyzer",
+            "FFT Analyzer",
+            "Machine Vibration Monitor",
+            "Portable Vibration Meter",
+            "Condition Monitoring System",
+            "Electrodynamic Shaker",
+            "Balancing Machine",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "dencl",
+    name: "Density Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "Hydrometer",
+            "Specific Gravity Hydrometer",
+            "Baume Hydrometer",
+            "API Gravity Hydrometer",
+            "Alcohol Hydrometer",
+            "Thermohydrometer",
+            "Digital Density Meter",
+          ],
+          [
+            "Density Standard",
+            "Pycnometer",
+            "Standard Density Balls",
+            "Bulk Density Cylinder",
+            "Specific Gravity Bottle",
+            "Inline Density Meter",
+            "Coriolis Density Meter",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "hvcl",
+    name: "High Voltage Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "High Voltage Divider",
+            "HV Probe",
+            "High Voltage Voltmeter",
+            "High Voltage Tester",
+            "HV AC/DC Measurement System",
+            "Peak Voltmeter",
+            "Electrostatic Voltmeter",
+          ],
+          [
+            "Insulation Tester / Megger",
+            "Hipot Tester",
+            "Dielectric Strength Tester",
+            "Partial Discharge Testing Kit",
+            "Tan Delta Testing Kit",
+            "Transformer Turns Ratio Tester",
+            "High Voltage Source / Measure",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "rfcl",
+    name: "RF & Power Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "RF Power Meter",
+            "RF Power Sensor",
+            "Peak Power Meter",
+            "RF Millivoltmeter",
+            "Directional Power Meter",
+            "Signal Generator",
+          ],
+          [
+            "RF Signal Generator",
+            "Network Analyzer",
+            "Spectrum Analyzer",
+            "Vector Signal Analyzer",
+            "Attenuator",
+            "Directional Coupler",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "srcl",
+    name: "Speed / RPM Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "Contact Tachometer",
+            "Non-Contact Tachometer",
+            "Digital Tachometer",
+            "Analog Tachometer",
+            "Handheld Tachometer",
+            "Panel Tachometer",
+            "Speed Indicator",
+          ],
+          [
+            "Magnetic Pickup",
+            "Proximity Speed Sensor",
+            "Photoelectric Speed Sensor",
+            "Hall Effect Speed Sensor",
+            "Rotary Encoder",
+            "RPM Transmitter",
+            "Stroboscope",
+          ],
+        ]
+      },
+    ]
+  },
+  {
+    id: "tfcl",
+    name: "Time & Frequency Calibration Lab",
+    groups: [
+      {
+        columns: [
+          [
+            "Stopwatch",
+            "Digital Timer",
+            "Time Totalizer",
+            "Timer / Counter",
+            "Process Timer",
+            "Time Relay",
+            "Chronometer",
+          ],
+          [
+            "Frequency Counter",
+            "Universal Counter",
+            "Frequency Meter",
+            "Function Generator",
+            "Signal Generator",
+            "Rubidium Frequency Standard",
+            "GPS Disciplined Oscillator",
           ],
         ]
       },
